@@ -30,7 +30,7 @@ The following **additional** features are implemented:
 Here's a walkthrough of implemented required features:
 
 ![Demo](listicle.gif)
-link -> https://imgur.com/a/aJkdAJ0
+link -> https://imgur.com/a/neGuSDS
 
 <!-- Replace this with whatever GIF tool you used! -->
 GIF created with Kap GIF tool here
