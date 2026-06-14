@@ -1,4 +1,5 @@
 import express from 'express'
+import 'dotenv/config'
 import gamesRouter from './routes/games.js'
 
 const app = express()
