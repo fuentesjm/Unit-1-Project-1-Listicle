@@ -41,7 +41,10 @@ GIF created with Kap GIF tool here
 
 ## Notes
 
-Describe any challenges encountered while building the app or any additional context you'd like to add.
+Problems that occured:
+- wrong package name in import for dotenv.js
+- import pool needed braces
+- had to play around with PGHOST
 
 ## License
 
